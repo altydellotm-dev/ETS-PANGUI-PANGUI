@@ -1,0 +1,464 @@
+/* ==========================================
+   IMPORTATION DE LA POLICE GOOGLE FONTS
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* ==========================================
+   RÉINITIALISATION DES MARGES ET PADDINGS
+========================================== */
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+}
+
+
+/* ==========================================
+   STYLE GÉNÉRAL DE LA PAGE
+========================================== */
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background-color:#f4f6f9;
+
+    color:#333;
+
+    line-height:1.8;
+}
+
+
+/* ==========================================
+   DÉFILEMENT FLUIDE DES ANCRES
+========================================== */
+
+html{
+
+    scroll-behavior:smooth;
+}
+
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+
+/* ==========================================
+   HERO SECTION AVEC IMAGE DE FOND
+========================================== */
+
+#hero{
+
+    /* Image de fond */
+    background-image:url("boutique.jpeg");
+
+    /* L'image couvre toute la section */
+    background-size:cover;
+
+    /* Centrage de l'image */
+    background-position:center;
+
+    /* L'image reste fixe */
+    background-attachment:fixed;
+
+    /* Hauteur */
+    padding:120px 20px;
+
+    text-align:center;
+
+    color:white;
+
+    position:relative;
+}
+#hero::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    background:rgba(0,0,0,0.55);
+}
+#hero h1,
+#presentation,
+#btn-catalogue{
+
+    position:relative;
+
+    z-index:2;
+}
+
+/* ==========================================
+   TITRE PRINCIPAL
+========================================== */
+
+/* ==========================================
+   TITRE PRINCIPAL DE LA BOUTIQUE
+========================================== */
+
+#hero h1{
+
+    font-family: 'Orbitron', sans-serif;
+
+    font-size: 4rem;
+
+    font-weight: 800;
+
+    color: #facc15;
+
+    text-transform: uppercase;
+
+    letter-spacing: 4px;
+
+    text-shadow:
+    0 0 10px rgba(250,204,21,0.8),
+    0 0 20px rgba(250,204,21,0.6),
+    0 0 30px rgba(250,204,21,0.4);
+
+    margin-bottom: 20px;
+}
+/* Effet lorsque la souris passe sur le titre */
+
+#hero h1:hover{
+
+    color: white;
+
+    transform: scale(1.05);
+
+    transition: 0.4s;
+}
+
+
+/* ==========================================
+   TEXTE DE PRÉSENTATION
+========================================== */
+
+#presentation{
+
+    max-width:1000px;
+
+    margin:auto;
+
+    font-size:18px;
+
+    line-height:2;
+
+    margin-bottom:40px;
+}
+/* ==========================================
+   MISE EN VALEUR DU NOM DE LA BOUTIQUE
+========================================== */
+
+.nom-boutique{
+
+    color:#facc15;
+
+    font-weight:bold;
+
+    text-transform:uppercase;
+
+    text-shadow:
+    0 0 5px rgba(250,204,21,0.8),
+    0 0 10px rgba(250,204,21,0.6);
+}
+
+
+/* ==========================================
+   BOUTON CATALOGUE
+========================================== */
+
+#btn-catalogue{
+
+    display:inline-block;
+
+    background:#f59e0b;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+
+/* ==========================================
+   EFFET SUR LE BOUTON
+========================================== */
+
+#btn-catalogue:hover{
+
+    background:black;
+
+    color:white;
+
+    transform:scale(1.05);
+
+    transition:0.4s;
+}
+
+
+/* ==========================================
+   SECTION PRODUITS
+========================================== */
+
+#produits{
+
+    width:90%;
+
+    margin:auto;
+
+    padding:60px 0;
+}
+
+
+/* ==========================================
+   TITRE DES PRODUITS
+========================================== */
+
+#produits h2{
+
+    text-align:center;
+
+    color:#2563eb;
+
+    margin-bottom:40px;
+
+    font-size:2.5rem;
+}
+
+
+/* ==========================================
+   CONTENEUR DES CARTES
+========================================== */
+
+.conteneur-produits{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(3,1fr);
+
+    gap:30px;
+}
+
+
+/* ==========================================
+   CARTE PRODUIT
+========================================== */
+
+.carte{
+
+    background:white;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.1);
+
+    transition:0.3s;
+}
+
+
+/* ==========================================
+   EFFET HOVER SUR LES CARTES
+========================================== */
+
+.carte:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 8px 20px rgba(0,0,0,0.2);
+}
+
+
+/* ==========================================
+   IMAGES DES PRODUITS
+========================================== */
+
+.carte img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+}
+
+
+/* ==========================================
+   TITRE DU PRODUIT
+========================================== */
+
+.carte h3{
+
+    padding:15px;
+
+    color:#1e3a8a;
+}
+
+
+/* ==========================================
+   DESCRIPTION DU PRODUIT
+========================================== */
+
+.carte p{
+
+    padding:0 15px 15px;
+}
+
+
+/* ==========================================
+   PRIX DU PRODUIT
+========================================== */
+
+.prix{
+
+    color:#2563eb;
+
+    font-weight:bold;
+
+    font-size:1.2rem;
+
+    transition:0.4s;
+}
+
+.prix:hover{
+
+    color:#22c55e;
+
+    letter-spacing:1px;
+
+    transform:scale(1.1);
+
+    cursor:pointer;
+}
+
+
+/* ==========================================
+   SECTION CONTACT
+========================================== */
+
+#contact{
+
+    background:white;
+
+    width:80%;
+
+    margin:50px auto;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:
+    0 4px 15px rgba(0,0,0,0.1);
+
+    text-align:center;
+}
+
+
+/* ==========================================
+   TITRE CONTACT
+========================================== */
+
+#contact h2{
+
+    color:#2563eb;
+
+    margin-bottom:20px;
+}
+
+
+/* ==========================================
+   PARAGRAPHES CONTACT
+========================================== */
+
+#contact p{
+
+    margin-bottom:15px;
+}
+
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+#footer{
+
+    background:#111827;
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px 20px;
+}
+
+
+/* ==========================================
+   PARAGRAPHES DU FOOTER
+========================================== */
+
+#footer p{
+
+    margin-bottom:10px;
+}
+
+
+/* ==========================================
+   RESPONSIVE TABLETTE
+========================================== */
+
+@media(max-width:900px){
+
+    .conteneur-produits{
+
+        grid-template-columns:
+        repeat(2,1fr);
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE TÉLÉPHONE
+========================================== */
+
+@media(max-width:600px){
+
+    .conteneur-produits{
+
+        grid-template-columns:1fr;
+    }
+
+    #hero h1{
+
+        font-size:2.2rem;
+    }
+
+    #presentation{
+
+        font-size:16px;
+    }
+}
